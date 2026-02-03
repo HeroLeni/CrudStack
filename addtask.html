@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Task</title>
+    <link rel="stylesheet" href="./css/task.css">
+</head>
+<body>
+    <form id="task-form">
+
+        <a href="./index.html">Back to tasks</a>
+                <input type="text" id="task-title" placeholder="what task do you want to track?" required>
+
+                <div class="sidebar">
+                <a href="index.html">Dashboard</a>
+                <a href="addtask.html">MyTasks</a>
+                <a href="profiles.html">Profile</a>
+
+                <select id="task-category">
+                    <option value="Math">Mathematics</option>
+                    <option value="Physics">Physics</option>
+                    <option value="English">English</option>
+                    <option value="History">History</option>
+                    <option value="Computer Science">ComputerScience</option>
+                    <option value="Literature">Literature</option>
+                    <option value="Software Engineering">SoftwareEngineering</option>
+                    <option value="Economy">Economy</option>
+                </select>
+
+                <select id="task-priority">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+
+                <select id="task-status">
+                    <option value="low">Low</option>
+                    <option value="medium">Medium</option>
+                    <option value="high">High</option>
+                </select>
+
+                <button id="newTask">add task</button>
+                <script type="module" src="./js/task.js"></script>
+</body>
+</html>

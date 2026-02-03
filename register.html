@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="./css/register.css">
+</head>
+<body>
+    <form id="registerForm" class="auth-form">
+    <div class="logo">
+        <img src="./assets/crudzaso.png" alt="crudzasologo">
+
+    </div>
+    <div class="mb-3">
+    <label for="FullName1" class="form-label">Full name</label>
+    <input type="string" class="form-control" id="inputName" aria-describedby="nameHelp">
+    <div id="nameHelp" class="form-text"></div>
+
+    <div class="mb-3">
+        <label for="exampleInputEmail1" class="form-label">Email address</label>
+        <input type="email" class="form-control" id="inputEmail" aria-describedby="emailHelp">
+    <div id="emailHelp" class="form-text"></div>
+  </div>
+    <div class="mb-3">
+        <label for="exampleInputPassword1" class="form-label">Password</label>
+        <input type="password" class="form-control" id="inputPassword">
+    </div>
+    <div class="mb-3">
+        <label for="InputPassword2" class="form-label">Confirm Password</label>
+        <input type="password" class="form-control" id="passwordVerification">
+    </div>
+    <div id="errorMessage" class="error-message"></div>
+  <div class="mb-3 form-check">
+    
+  </div>
+  <button type="submit" id="btnSubmit" class="btn btn-primary">Submit</button>
+
+  </form>
+
+    <script src="./js/register.js"></script>
+</body>
+</html>
